@@ -4,7 +4,7 @@ package-lock.json
 /backups
 /integration/integration.csv
 /node_modules
-
+/PUBLISHING.md
 
 # Ignore GitHub Actions workflows
 .github/workflows/

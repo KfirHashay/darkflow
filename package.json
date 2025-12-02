@@ -1,32 +1,55 @@
 {
-  "name": "darkflow",
-  "displayName": "Darkflow",
-  "description": "A clean, balanced dark theme inspired by Default Dark Modern with softer comments and improved readability.",
-  "version": "0.0.3",
-  "publisher": "kfirhashay",
-  "engines": {
-    "vscode": "^1.90.0"
-  },
-  "categories": [
-    "Themes"
-  ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/KfirHashay/darkflow.git"
-  },
-  "contributes": {
-    "themes": [
-      {
-        "label": "Darkflow",
-        "uiTheme": "vs-dark",
-        "path": "./themes/darkflow-color-theme.json"
-      }
-    ]
-  },
-  "devDependencies": {
-    "vsce": "^2.15.0"
-  },
-  "volta": {
-    "node": "20.19.6"
-  }
+    "name": "darkflow",
+    "displayName": "Darkflow - Teal Dark Theme",
+    "description": "A sleek, modern dark theme with teal accents, vibrant bracket colorization, and comprehensive syntax highlighting. Inspired by Default Dark Modern with enhanced readability and a unique color palette.",
+    "version": "0.0.4",
+    "publisher": "kfirhashay",
+    "author": {
+        "name": "Kfir Hashay"
+    },
+    "license": "MIT",
+    "galleryBanner": {
+        "color": "#181818",
+        "theme": "dark"
+    },
+    "engines": {
+        "vscode": "^1.90.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "keywords": [
+        "dark theme",
+        "teal",
+        "modern",
+        "colorful brackets",
+        "syntax highlighting",
+        "react",
+        "typescript",
+        "python",
+        "readable"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/KfirHashay/darkflow.git"
+    },
+    "bugs": {
+        "url": "https://github.com/KfirHashay/darkflow/issues"
+    },
+    "homepage": "https://github.com/KfirHashay/darkflow#readme",
+    "contributes": {
+        "themes": [
+            {
+                "label": "Darkflow",
+                "uiTheme": "vs-dark",
+                "path": "./themes/darkflow-color-theme.json"
+            }
+        ]
+    },
+    "devDependencies": {
+        "@vscode/vsce": "^2.15.0"
+    },
+    "volta": {
+        "node": "20.19.6"
+    }
 }
