@@ -1,0 +1,19 @@
+.env
+
+package-lock.json
+/backups
+/integration/integration.csv
+/node_modules
+
+
+# Ignore GitHub Actions workflows
+.github/workflows/
+
+# Ignore self-hosted runner files
+actions-runner/
+.github/actions-runner/
+
+# Ignore GitHub Actions temp files & logs
+.github/*.log
+.github/workflows/*.log
+.github/actions-runner/_work/

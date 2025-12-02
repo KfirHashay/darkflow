@@ -1,0 +1,32 @@
+{
+  "name": "darkflow",
+  "displayName": "Darkflow",
+  "description": "A clean, balanced dark theme inspired by Default Dark Modern with softer comments and improved readability.",
+  "version": "0.0.3",
+  "publisher": "kfirhashay",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KfirHashay/darkflow.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Darkflow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/darkflow-color-theme.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "vsce": "^2.15.0"
+  },
+  "volta": {
+    "node": "20.19.6"
+  }
+}
