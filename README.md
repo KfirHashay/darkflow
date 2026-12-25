@@ -8,9 +8,9 @@ A sleek, modern dark theme for VS Code with **teal accents**, **vibrant bracket 
 
 ### 🎨 Beautiful Color Palette
 
--   **Primary Accent**: Vibrant teal (`#008c7d`) for focus and active states
+-   **Primary Accent**: Teal for buttons (`#0f766e`), focus and active states (`#14b8a6`), and links (`#76c7c0`)
 -   **Soft Purple**: Elegant purple (`#bc9abc`) for secondary accents
--   **Dark Backgrounds**: Carefully balanced dark grays for reduced eye strain
+-   **Dark Backgrounds**: Blue-tinted dark grays that keep the code in focus
 -   **Vibrant Syntax Colors**: Each language element has been thoughtfully colored
 
 ### 🌈 Advanced Bracket Colorization
@@ -18,11 +18,11 @@ A sleek, modern dark theme for VS Code with **teal accents**, **vibrant bracket 
 Six distinct, harmonious colors for bracket pairs:
 
 -   **Teal** (`#76c7c0`)
+-   **Purple** (`#8b7cf0`)
 -   **Warm Yellow** (`#f5c542`)
--   **Purple** (`#6c5ce7`)
--   **Light Blue** (`#74b9ff`)
--   **Soft Orange** (`#fdcb6e`)
 -   **Lavender** (`#a29bfe`)
+-   **Soft Orange** (`#f08a5d`)
+-   **Light Lime** (`#d9f99d`)
 
 ### 📝 Comprehensive Syntax Highlighting
 
@@ -120,16 +120,18 @@ For the best experience, add these to your `settings.json`:
 
 | Use Case           | Color                                                           | Hex       |
 | ------------------ | --------------------------------------------------------------- | --------- |
-| Primary Accent     | ![#008c7d](https://via.placeholder.com/15/008c7d/000000?text=+) | `#008c7d` |
+| Accent, Buttons    | ![#0f766e](https://via.placeholder.com/15/0f766e/000000?text=+) | `#0f766e` |
+| Accent, Focus      | ![#14b8a6](https://via.placeholder.com/15/14b8a6/000000?text=+) | `#14b8a6` |
+| Accent, Links      | ![#76c7c0](https://via.placeholder.com/15/76c7c0/000000?text=+) | `#76c7c0` |
 | Secondary Accent   | ![#bc9abc](https://via.placeholder.com/15/bc9abc/000000?text=+) | `#bc9abc` |
-| Editor Background  | ![#1F1F1F](https://via.placeholder.com/15/1F1F1F/000000?text=+) | `#1F1F1F` |
-| Sidebar Background | ![#181818](https://via.placeholder.com/15/181818/000000?text=+) | `#181818` |
+| Editor Background  | ![#1e2428](https://via.placeholder.com/15/1e2428/000000?text=+) | `#1e2428` |
+| Sidebar Background | ![#0d1216](https://via.placeholder.com/15/0d1216/000000?text=+) | `#0d1216` |
 
 ### Syntax Colors
 
 | Element       | Color                                                           | Hex       |
 | ------------- | --------------------------------------------------------------- | --------- |
-| Comments      | ![#7fb36a](https://via.placeholder.com/15/7fb36a/000000?text=+) | `#7fb36a` |
+| Comments      | ![#7aae65](https://via.placeholder.com/15/7aae65/000000?text=+) | `#7aae65` |
 | Strings       | ![#ce9178](https://via.placeholder.com/15/ce9178/000000?text=+) | `#ce9178` |
 | Keywords      | ![#c586c0](https://via.placeholder.com/15/c586c0/000000?text=+) | `#c586c0` |
 | Functions     | ![#dcdcaa](https://via.placeholder.com/15/dcdcaa/000000?text=+) | `#dcdcaa` |
